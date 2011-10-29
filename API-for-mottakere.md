@@ -16,4 +16,36 @@ Etter autentisering kan følgende GET request gjøres for å få brukerinformasj
 
     GET https://www.digipost.no/post/privat/konto
 
+Her er et eksempel på hva konto-ressurser returnerer:
+
+    { "aktiv" : true,
+      "aktiveringsstatusinnstillingerUri" : "https://www.digipost.no/post/privat/innstillinger/aktiveringsstatus/1337",
+      "arkivUri" : "https://www.digipost.no/post/privat/konto/1337/arkiv",
+      "autentiseringsnivaaUri" : "https://www.digipost.no/post/privat/autentiseringsnivaa",
+      "avregistrerForEKvitteringUri" : "https://www.digipost.no/post/privat/innstillinger/ekvitteringavmelding/1337",
+      "dechiffrerUriUri" : "https://www.digipost.no/post/privat/dechiffrerurl",
+      "dokumentopplastingUri" : "https://www.digipost.no/post/privat/dokument",
+      "ekvitteringUri" : "https://www.digipost.no/post/privat/ekvittering",
+      "ekvitteringsbruker" : false,
+      "features" : { "ekvittering" : false },
+      "id" : 1337,
+      "kjokkenbenkUri" : "https://www.digipost.no/post/privat/konto/1337/kjokkenbenk",
+      "kontodetaljerUri" : "https://www.digipost.no/post/privat/kontodetaljer",
+      "kortadministrasjonUri" : "https://www.digipost.no/post/privat/kortadministrasjon",
+      "navn" : "Olav Frihagen Bjørkøy",
+      "passordinnstillingerUri" : "https://www.digipost.no/post/privat/innstillinger/passord/1337",
+      "postkasseUri" : "https://www.digipost.no/post/privat/konto/1337/postkasse",
+      "registrerForEKvitteringUri" : "https://www.digipost.no/post/privat/konto/1337/registrerForEKvittering",
+      "reservasjonsinnstillingerUri" : "https://www.digipost.no/post/privat/innstillinger/reservasjoner/1337",
+      "settSisteSplashScreenUri" : "https://www.digipost.no/post/privat/splashscreen",
+      "sisteSplashScreen" : "",
+      "token" : "123456789009876543211234567890",
+      "uri" : "https://www.digipost.no/post/privat/konto/1337",
+      "varslingsinnstillingerUri" : "https://www.digipost.no/post/privat/innstillinger/varsling/1337"
+    }
+
 Et godt tips er å bruke et verktøy som Firebug på digipost.no for å se requestene som går frem og tilbake. 
+
+## Token
+
+Som vist ovenfor inneholder konto-ressursen et felt som heter "token". Dette feltet brukes til videre autentisering, og må være med i alle følgende GET og POST requests. Husk at en session cookie man får ed login også må være satt. 
