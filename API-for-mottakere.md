@@ -52,7 +52,7 @@ Et godt tips er å bruke et verktøy som Firebug på digipost.no for å se reque
 
 Som vist ovenfor inneholder konto-ressursen et felt som heter "token". Dette feltet brukes til videre autentisering, og må være med i alle følgende POST requests (ikke GET). Husk at en session cookie man får ed login også må være satt. 
 
-## Eksempel: Tå tak i alle brev i postkassen.
+## Eksempel: Få tak i alle brev i postkassen.
 
 Når man er logget inn og har fått tak i konto-ressursen, kan man for eksempel spørre etter alle brev i postkassen.
 
