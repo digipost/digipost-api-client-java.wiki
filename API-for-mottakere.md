@@ -16,7 +16,7 @@ Etter autentisering kan følgende GET request gjøres for å få brukerinformasj
 
     GET https://www.digipost.no/post/privat/konto
 
-Eksempel i jQuery:
+Eksempel i jQuery (dette må kjøres i konteksten av digipost.no, altså f.eks ved hjelp av Firebug når man står på www.digipost.no):
 
 
     $.ajax({
