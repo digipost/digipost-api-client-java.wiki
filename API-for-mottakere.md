@@ -16,6 +16,8 @@ Etter autentisering kan følgende GET request gjøres for å få brukerinformasj
 
     GET https://www.digipost.no/post/privat/konto
 
+## Konto-ressursen (Root REST Resource)
+
 Her er et eksempel på hva konto-ressurser returnerer:
 
     { "aktiv" : true,
@@ -48,4 +50,20 @@ Et godt tips er å bruke et verktøy som Firebug på digipost.no for å se reque
 
 ## Token
 
-Som vist ovenfor inneholder konto-ressursen et felt som heter "token". Dette feltet brukes til videre autentisering, og må være med i alle følgende GET og POST requests. Husk at en session cookie man får ed login også må være satt. 
+Som vist ovenfor inneholder konto-ressursen et felt som heter "token". Dette feltet brukes til videre autentisering, og må være med i alle følgende POST requests (ikke GET). Husk at en session cookie man får ed login også må være satt. 
+
+## Eksempel: Tå tak i alle brev i postkassen.
+
+Når man er logget inn og har fått tak i konto-ressursen, kan man for eksempel spørre etter alle brev i postkassen.
+
+Brevene i postkassen fås ved et enkelt GET request.
+
+    GET https://www.digipost.no/post/privat/konto/1337/postkasse
+
+Her er linken den man får som en del av konto-ressursen. Tallet tilsvarer bruker-IDen. Husk at den initsielle session cookie'en må være en del av requesten (satt som headeren "cookie" i requesten).
+
+
+
+
+
+
