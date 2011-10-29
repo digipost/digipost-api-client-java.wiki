@@ -16,9 +16,9 @@ Etter autentisering kan følgende GET request gjøres for å få brukerinformasj
 
     GET https://www.digipost.no/post/privat/konto
 
-## Konto-ressursen (Root REST Resource)
+## Konto
 
-Her er et eksempel på hva konto-ressurser returnerer:
+Her er et eksempel på hva konto-ressursen returnerer:
 
     { "aktiv" : true,
       "aktiveringsstatusinnstillingerUri" : "https://www.digipost.no/post/privat/innstillinger/aktiveringsstatus/1337",
