@@ -10,7 +10,18 @@ Autentisering gjøres med et enkelt POST-request, som inneholder fødselsnummer 
     
     PARAMS: foedselsnummer=1234567890&passord=FOOBAR
 
-Denne gir tilbake en cookie som du må ta vare på i alle requestene.
+Denne gir tilbake en cookie som du må ta vare på i alle requestene. Eksempel i jQuery:
+
+    $.ajax({
+        type: "POST",
+        url: "https://www.digipost.no/post/passordautentisering",
+        data: {
+            foedselsnummer: "1234567890",
+            passord: "1234567890"
+        },
+        success: function(res) { console.log("success", res); },
+        error: function(res) { console.log("error", res); }
+    });
 
 Etter autentisering kan følgende GET request gjøres for å få brukerinformasjon og linker til tilgjengelige ressurser:
 
