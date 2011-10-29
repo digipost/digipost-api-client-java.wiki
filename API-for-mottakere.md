@@ -46,6 +46,8 @@ Her er et eksempel på hva konto-ressurser returnerer:
       "varslingsinnstillingerUri" : "https://www.digipost.no/post/privat/innstillinger/varsling/1337"
     }
 
+Konto-ressursen gir deg alle linkene du trenger til videre operasjoner. I god stil trenger du altså ikke hard-code noen linker i din applikasjon, annet enn "https://digipost.no/privat/konto". :)
+
 Et godt tips er å bruke et verktøy som Firebug på digipost.no for å se requestene som går frem og tilbake. 
 
 ## Token
